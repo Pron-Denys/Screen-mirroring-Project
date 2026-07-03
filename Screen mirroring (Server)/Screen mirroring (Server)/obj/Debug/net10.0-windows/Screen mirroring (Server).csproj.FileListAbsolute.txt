@@ -1,0 +1,16 @@
+C:\Users\User\source\repos\Screen mirroring (Server)\Screen mirroring (Server)\bin\Debug\net10.0-windows\Screen mirroring (Server).exe
+C:\Users\User\source\repos\Screen mirroring (Server)\Screen mirroring (Server)\bin\Debug\net10.0-windows\Screen mirroring (Server).deps.json
+C:\Users\User\source\repos\Screen mirroring (Server)\Screen mirroring (Server)\bin\Debug\net10.0-windows\Screen mirroring (Server).runtimeconfig.json
+C:\Users\User\source\repos\Screen mirroring (Server)\Screen mirroring (Server)\bin\Debug\net10.0-windows\Screen mirroring (Server).dll
+C:\Users\User\source\repos\Screen mirroring (Server)\Screen mirroring (Server)\bin\Debug\net10.0-windows\Screen mirroring (Server).pdb
+C:\Users\User\source\repos\Screen mirroring (Server)\Screen mirroring (Server)\obj\Debug\net10.0-windows\Screen_mirroring__Server_.Form1.resources
+C:\Users\User\source\repos\Screen mirroring (Server)\Screen mirroring (Server)\obj\Debug\net10.0-windows\Screen mirroring (Server).csproj.GenerateResource.cache
+C:\Users\User\source\repos\Screen mirroring (Server)\Screen mirroring (Server)\obj\Debug\net10.0-windows\Screen mirroring (Server).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\Screen mirroring (Server)\Screen mirroring (Server)\obj\Debug\net10.0-windows\Screen mirroring (Server).AssemblyInfoInputs.cache
+C:\Users\User\source\repos\Screen mirroring (Server)\Screen mirroring (Server)\obj\Debug\net10.0-windows\Screen mirroring (Server).AssemblyInfo.cs
+C:\Users\User\source\repos\Screen mirroring (Server)\Screen mirroring (Server)\obj\Debug\net10.0-windows\Screen mirroring (Server).csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Screen mirroring (Server)\Screen mirroring (Server)\obj\Debug\net10.0-windows\Screen mirroring (Server).dll
+C:\Users\User\source\repos\Screen mirroring (Server)\Screen mirroring (Server)\obj\Debug\net10.0-windows\refint\Screen mirroring (Server).dll
+C:\Users\User\source\repos\Screen mirroring (Server)\Screen mirroring (Server)\obj\Debug\net10.0-windows\Screen mirroring (Server).pdb
+C:\Users\User\source\repos\Screen mirroring (Server)\Screen mirroring (Server)\obj\Debug\net10.0-windows\Screen mirroring (Server).genruntimeconfig.cache
+C:\Users\User\source\repos\Screen mirroring (Server)\Screen mirroring (Server)\obj\Debug\net10.0-windows\ref\Screen mirroring (Server).dll

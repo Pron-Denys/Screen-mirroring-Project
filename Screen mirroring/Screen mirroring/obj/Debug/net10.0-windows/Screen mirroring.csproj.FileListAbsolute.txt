@@ -1,0 +1,16 @@
+C:\Users\User\source\repos\Screen mirroring\Screen mirroring\bin\Debug\net10.0-windows\Screen mirroring.exe
+C:\Users\User\source\repos\Screen mirroring\Screen mirroring\bin\Debug\net10.0-windows\Screen mirroring.deps.json
+C:\Users\User\source\repos\Screen mirroring\Screen mirroring\bin\Debug\net10.0-windows\Screen mirroring.runtimeconfig.json
+C:\Users\User\source\repos\Screen mirroring\Screen mirroring\bin\Debug\net10.0-windows\Screen mirroring.dll
+C:\Users\User\source\repos\Screen mirroring\Screen mirroring\bin\Debug\net10.0-windows\Screen mirroring.pdb
+C:\Users\User\source\repos\Screen mirroring\Screen mirroring\obj\Debug\net10.0-windows\Screen_mirroring.Form1.resources
+C:\Users\User\source\repos\Screen mirroring\Screen mirroring\obj\Debug\net10.0-windows\Screen mirroring.csproj.GenerateResource.cache
+C:\Users\User\source\repos\Screen mirroring\Screen mirroring\obj\Debug\net10.0-windows\Screen mirroring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\Screen mirroring\Screen mirroring\obj\Debug\net10.0-windows\Screen mirroring.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\Screen mirroring\Screen mirroring\obj\Debug\net10.0-windows\Screen mirroring.AssemblyInfo.cs
+C:\Users\User\source\repos\Screen mirroring\Screen mirroring\obj\Debug\net10.0-windows\Screen mirroring.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Screen mirroring\Screen mirroring\obj\Debug\net10.0-windows\Screen mirroring.dll
+C:\Users\User\source\repos\Screen mirroring\Screen mirroring\obj\Debug\net10.0-windows\refint\Screen mirroring.dll
+C:\Users\User\source\repos\Screen mirroring\Screen mirroring\obj\Debug\net10.0-windows\Screen mirroring.pdb
+C:\Users\User\source\repos\Screen mirroring\Screen mirroring\obj\Debug\net10.0-windows\Screen mirroring.genruntimeconfig.cache
+C:\Users\User\source\repos\Screen mirroring\Screen mirroring\obj\Debug\net10.0-windows\ref\Screen mirroring.dll
